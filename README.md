@@ -59,6 +59,8 @@ The system allows customers to place products in a smart cart, automatically det
 - Member 21: [Ahmed Metwally Mohamed Bastawesy]
 - Member 22:[Youssef Hany Esmail Hassan]
 - Member 23:[Mohamed atef Mohamed dardary]
+- Member 24:[mazen ali hamed Elhamrawi]
+- Member 25:[Selim taha zenhom eladawy]
 
 
 
